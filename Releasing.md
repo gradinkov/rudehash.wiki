@@ -7,6 +7,7 @@ export VERSION="8.0"
 sed -i "s@\\$Version = \".*\"@\$Version = \"${VERSION}\"@" rudehash.ps1
 sed -i "s@\!define VERSION \".*\"@\!define VERSION \"${VERSION}\"@" rudehash.nsi
 sed "s@## RudeHash ${VERSION} (.*)@## RudeHash ${VERSION} ($(date +%Y-%m-%d))@" CHANGELOG.md
+git diff
 git add --all && git commit --message="Release time"
 git tag -a v${VERSION} -m "${VERSION} release"
 git push tags
@@ -15,3 +16,9 @@ git push tags
 ~~~~
 
 # After release
+
+~~~~
+export VERSION="9.0-dev"
+sed -i "s@\\$Version = \".*\"@\$Version = \"${VERSION}\"@" rudehash.ps1
+sed -i "s@\!define VERSION \".*\"@\!define VERSION \"${VERSION}\"@" rudehash.nsi
+~~~~
