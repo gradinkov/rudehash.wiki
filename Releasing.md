@@ -1,5 +1,7 @@
 # Before release
 
+Verify that the config editor schema and the README match the PowerShell definitions.
+
 ~~~~
 export VERSION="8.0"
 sed -bi "s@^\$Version = \".*\"@\$Version = \"${VERSION}\"@" rudehash.ps1
