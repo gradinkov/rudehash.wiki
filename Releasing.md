@@ -15,7 +15,9 @@ git push tags
 ./build-installer.sh
 ~~~~
 
-Then [create a new release](https://github.com/gradinkov/rudehash/releases/new):
+# Release
+
+[Create a new release](https://github.com/gradinkov/rudehash/releases/new):
 
 * Tag version: v8.0
 * Release title: RudeHash 8.0
