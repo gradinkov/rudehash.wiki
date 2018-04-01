@@ -9,7 +9,6 @@ git diff
 git add --all && git commit --message="Release time"
 git tag -a v${VERSION} -m "${VERSION} release"
 git push tags
-./build-electron.sh
 ./build-installer.sh
 ~~~~
 
