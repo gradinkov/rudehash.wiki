@@ -28,9 +28,11 @@ git push --tags
 
 Then:
 
-* Update version info in `globals.php`.
-* Change `DEVEL` to `false` in `globals.php`.
-* Update `download/relnotes.md`.
+* Update version info in `globals.php`
+* Change `DEVEL` to `false` in `globals.php`
+* Update `download/relnotes.md`
+* Post to Twitter
+* Post to Reddit
 
 # After release
 
