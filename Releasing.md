@@ -19,6 +19,8 @@ git push tags
 
 ~~~~
 export VERSION="9.0-dev"
-sed -i "s@\\$Version = \".*\"@\$Version = \"${VERSION}\"@" rudehash.ps1
-sed -i "s@\!define VERSION \".*\"@\!define VERSION \"${VERSION}\"@" rudehash.nsi
+sed -bi "s@^\$Version = \".*\"@\$Version = \"${VERSION}\"@" rudehash.ps1
+sed -bi "s@^\!define VERSION \".*\"@\!define VERSION \"${VERSION}\"@" rudehash.nsi
+git diff
+git add --all && git commit --message="Prepare for next release"
 ~~~~
