@@ -29,7 +29,8 @@ git push --tags
 Then:
 
 * Update version info in `globals.php`.
-* Update `download\relnotes.md`.
+* Change `DEVEL` to `false` in `globals.php`.
+* Update `download/relnotes.md`.
 
 # After release
 
