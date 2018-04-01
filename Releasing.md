@@ -1,6 +1,8 @@
 # Before release
 
-Verify that the config editor schema and the README match the PowerShell definitions.
+1. Verify that the config editor schema and the README match the PowerShell definitions.
+
+2. Check all miners for updates.
 
 ~~~~
 export VERSION="8.0"
