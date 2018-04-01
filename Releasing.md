@@ -26,6 +26,8 @@ git push tags
 
 Then attach `rudehash-8.0.exe` as binary.
 
+Update version info on download page.
+
 # After release
 
 ~~~~
