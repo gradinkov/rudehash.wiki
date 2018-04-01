@@ -1,7 +1,5 @@
 # Before release
 
-In Git Bash:
-
 ~~~~
 export VERSION="8.0"
 sed -bi "s@^\$Version = \".*\"@\$Version = \"${VERSION}\"@" rudehash.ps1
