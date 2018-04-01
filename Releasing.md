@@ -12,6 +12,7 @@ sed -bi "s@^## RudeHash ${VERSION} (.*)@## RudeHash ${VERSION} ($(date +%Y-%m-%d
 git diff
 git add --all && git commit --message="Release time"
 git tag -a v${VERSION} -m "${VERSION} release"
+git push
 git push --tags
 ./build-installer.sh
 ~~~~
