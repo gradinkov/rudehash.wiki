@@ -24,10 +24,12 @@ git push --tags
 * Tag version: v8.0
 * Release title: RudeHash 8.0
 * Description: changelog's relevant part
+* Attach `rudehash-8.0.exe` as binary.
 
-Then attach `rudehash-8.0.exe` as binary.
+Then:
 
-Update version info on download page.
+* Update version info in `globals.php`.
+* Update `download\relnotes.md`.
 
 # After release
 
