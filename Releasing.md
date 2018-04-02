@@ -4,6 +4,8 @@
 
 2. Check all miners for updates.
 
+3. Check if any coin got listed on WhatToMine.
+
 ~~~~
 export VERSION="8.0"
 sed -bi "s@^\$Version = \".*\"@\$Version = \"${VERSION}\"@" rudehash.ps1
