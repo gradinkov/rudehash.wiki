@@ -1,4 +1,6 @@
-# Before release
+# Stable Release
+
+## Before release
 
 1. Verify that the config editor schema and the README match the PowerShell definitions.
 
@@ -19,7 +21,7 @@ git push --tags
 ./build-installer.sh
 ~~~~
 
-# Release
+## Release
 
 [Create a new release](https://github.com/gradinkov/rudehash/releases/new):
 
@@ -36,7 +38,7 @@ Then:
 * Post to Twitter
 * Post to Reddit
 
-# After release
+## After release
 
 ~~~~
 export VERSION="9.0-dev"
@@ -44,4 +46,13 @@ sed -bi "s@^\$Version = \".*\"@\$Version = \"${VERSION}\"@" rudehash.ps1
 sed -bi "s@^\!define VERSION \".*\"@\!define VERSION \"${VERSION}\"@" rudehash.nsi
 git diff
 git add --all && git commit --message="Prepare for next release"
+~~~~
+
+# Development Release
+
+~~~~
+export VERSION="9.0-dev-$(date +%Y%m%d)"
+git tag -a v${VERSION} -m "${VERSION} development release"
+git push
+git push --tags
 ~~~~
