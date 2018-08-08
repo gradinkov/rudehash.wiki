@@ -25,8 +25,8 @@ git push --tags
 
 [Create a new release](https://github.com/gradinkov/rudehash/releases/new):
 
-* Tag version: v8.0
-* Release title: RudeHash 8.0
+* Tag version: `v8.0`
+* Release title: `RudeHash 8.0`
 * Description: changelog's relevant part
 * Attach `rudehash-8.0.exe` as binary.
 
@@ -50,9 +50,24 @@ git add --all && git commit --message="Prepare for next release"
 
 # Development Release
 
+## Before release
+
 ~~~~
 export VERSION="9.0-dev-$(date +%Y%m%d)"
 git tag -a v${VERSION} -m "${VERSION} development release"
 git push
 git push --tags
 ~~~~
+
+## Release
+
+[Create a new release](https://github.com/gradinkov/rudehash/releases/new):
+
+* Tag version: `v9.0-dev-20180808`
+* Release title: `RudeHash 9.0-dev-20180808`
+* Description: changelog's relevant part
+* Attach `rudehash-9.0-dev-20180808.exe` as binary.
+
+Then:
+
+* Update version info in `globals.php`
